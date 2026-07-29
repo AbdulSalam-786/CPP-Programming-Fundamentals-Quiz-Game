@@ -1,0 +1,23 @@
+# Visual Studio / Build
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.log
+*.recipe
+*.user
+*.suo
+*.db
+*.vsidx
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
